@@ -1,0 +1,6 @@
+{
+  "name": "КЛИНОК — Симулятор дуэли",
+  "description": "First-person procedural 1v1 Soviet warehouse sword and pistol duel simulation with choreographed blade exchanges, line-matched blocks, cinematic dodges, and close-quarters grappling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
